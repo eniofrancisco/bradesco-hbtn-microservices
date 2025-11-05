@@ -1,0 +1,15 @@
+Microsserviços são uma forma moderna de montar sistemas quebrando tudo em pedaços menores e independentes. Cada pedaço (serviço) cuida de uma parte específica do negócio e funciona sozinho, sem depender dos outros. Isso é ótimo pra evitar que uma falha derrube tudo.
+
+Na arquitetura monolítica, tudo fica junto num único bloco: banco de dados, regras, funcionalidades... se uma parte falha, pode afetar o sistema inteiro. Já nos microsserviços, cada serviço tem seu próprio banco, pode ser feito em linguagens diferentes e é implantado separadamente.
+
+Três benefícios top dos microsserviços:
+1. Escalabilidade: dá pra aumentar só o serviço que precisa, sem mexer no resto.
+2. Independência: cada time pode trabalhar num serviço sem atrapalhar os outros.
+3. Resiliência: se um serviço cair, o resto continua funcionando.
+
+Sobre comunicação entre microsserviços, rola de três jeitos:
+- HTTP (tipo REST)
+- Mensageria (com filas, tipo RabbitMQ)
+- Eventos (um serviço publica e os outros reagem)
+
+É isso! Microsserviços são tipo montar um sistema com peças de LEGO: flexível, organizado e fácil de manter.

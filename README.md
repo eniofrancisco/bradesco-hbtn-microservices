@@ -1,11 +1,29 @@
-# Introdução a Microsserviços
+# Meu Projeto
 
-Este diretório contém um resumo informal sobre os conceitos de arquitetura de microsserviços.
+Este projeto tem como objetivo demonstrar o uso de containers com Docker e orquestração com Kubernetes.
 
-O arquivo 'resumo.txt' explica de forma leve e direta:
-- O que são microsserviços
-- Diferença entre arquitetura monolítica e microsserviços
-- Três benefícios principais dos microsserviços
-- Tipos de comunicação entre serviços
+## Tecnologias utilizadas
 
-Ideal para quem está começando e quer entender o básico sem complicação.
+- Docker
+- Kubernetes
+- Node.js
+- MongoDB
+
+## Como executar
+
+1. Clone o repositório:
+   'git clone https://github.com/seu-usuario/seu-projeto.git'
+
+2. Acesse a pasta do projeto:
+   'cd seu-projeto'
+
+3. Execute o container com Docker:
+   'docker-compose up -d'
+
+## Estrutura de microsserviços
+
+Cada serviço é isolado em seu próprio container e se comunica via API REST.
+
+## Licença
+
+Este projeto está sob a licença MIT.
